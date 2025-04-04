@@ -1,4 +1,4 @@
-This document describes the governance structure and working practices of the [] repository. Outlined below are the steps that developers should follow if they want to make contributions to this repository. 
+This page describes the governance structure and working practices of the [] repository. Outlined below are the steps that developers should follow if they want to make contributions to this repository. 
 
 ### Primary Developers and CODEOWNERS
 The primary developers for the [] repository are listed in the CODEOWNERS file. Their responsibilities are to watch the repository and participate in GitHub Discussions and Issues, receive alerts when changes are proposed, review, approve, and merge Pull Requests (PRs).
